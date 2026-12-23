@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "APESCO",
+    "description": "School website for Arua Public Secondary School.",
+    "techStack": ["HTML", "CSS"],
+    "githubUrl": "https://github.com/rachel47490/End-of-semester",
+    "liveUrl": "https://rachel47490.github.io/End-of-semester/"
+  },
+  {
+    "id": 2,
+    "title": "Recipe Sharing Website",
+    "description": "Submit recipes and filter them by cuisine.",
+    "techStack": ["HTML", "CSS", "JavaScript"],
+    "githubUrl": "https://github.com/rachel47490/your-repo",
+    "liveUrl": "https://rachel47490.github.io/your-repo/"
+  },
+  {
+    "id": 3,
+    "title": "Portfolio Website",
+    "description": "Responsive portfolio with a filterable project gallery.",
+    "techStack": ["HTML", "CSS", "JavaScript"],
+    "githubUrl": "https://github.com/rachel47490/portfolio",
+    "liveUrl": "https://rachel47490.github.io/portfolio/"
+  }
+]
