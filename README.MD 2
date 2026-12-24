@@ -1,0 +1,7 @@
+## Database setup
+1. Install PostgreSQL and create a database: CREATE DATABASE portfolio_db;
+2. Run database.sql to create the table and seed data
+3. Create a .env file (never commit it):
+   DB_USER, DB_PASSWORD, DB_NAME, DB_HOST, DB_PORT
+4. npm install
+5. node queryProjects.js
